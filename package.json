@@ -3,6 +3,7 @@
   "version": "2.0.4",
   "description": "Name to unicode emoji mapping.",
   "main": "lib/index.js",
+  "types": "index.d.ts",
   "directories": {
     "example": "example"
   },
