@@ -1,6 +1,6 @@
 {
   "name": "emoji-name-map",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "description": "Name to unicode emoji mapping.",
   "main": "lib/index.js",
   "types": "index.d.ts",
