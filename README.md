@@ -48,7 +48,8 @@ console.log(name.emoji);
 
 ## :memo: Documentation
 
-### `get(name)`
+### `get(name)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the emoji character (unicode) by providing the name.
 
 #### Params
